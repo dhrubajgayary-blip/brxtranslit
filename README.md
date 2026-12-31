@@ -1,6 +1,6 @@
 # brxtranslit: a Bodo typing engine
 
-Type **Bodo** (Boro, ISO 639-3 `brx`) in roman letters and get the word in Devanagari. This is the engine only: it takes a typed word and gives back the suggestions for a keyboard's suggestion bar. Anyone can use it.
+Type **Bodo** (Boro, ISO 639-3 `brx`) in roman letters and get the word in Devanagari. This is the engine only: it takes a typed word and gives back the suggestions for a keyboard's suggestion bar.
 
 ```
 $ brxtranslit data mwihur angni gaotargrablabw
