@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Type in Bodo</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<meta name="description" content="Type Bodo in roman letters and get Devanagari. Runs in your browser, nothing to install.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f7c325'/%3E%3Ctext x='16' y='24' font-size='22' font-weight='700' text-anchor='middle' fill='%232a1512'%3Eब%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="page.css">
+</head><body class="typing">
+<header><h1>Type in Bodo</h1>
+<a class="button" href="how.html">How it works</a><button id="clear">Clear</button><button id="copy" class="fill">Copy</button>
+<div class="mode" role="group" aria-label="Typing mode"><button id="bodo" aria-pressed="true" aria-label="Bodo" title="Bodo">ब</button><button id="eng" aria-pressed="false" aria-label="English" title="English">A</button></div></header>
+<textarea id="t" aria-label="Your text" placeholder="Type here, for example: mwihur" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off"></textarea>
+<div id="bar" role="group" aria-label="Suggestions"></div>
+<script src="page.js"></script>
+</body></html>

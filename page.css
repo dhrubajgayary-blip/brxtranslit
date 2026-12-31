@@ -1,0 +1,30 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1412);--ink:light-dark(#2a1512,#f6ebe4);--soft:light-dark(#6d5650,#c3aea6);--line:light-dark(#e6dbd6,#43322d);--band:light-dark(#f7c325,#5e1620);--bink:light-dark(#2a1512,#fff3d6);--field:light-dark(#fff,#2a100f);--bar:light-dark(#8c1526,#3a0c13);--first:light-dark(#fff,#f7c325);--firstink:#2a1512;--red:light-dark(#a3182b,#ff8f8f)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,"Noto Sans Devanagari",sans-serif;overflow-x:clip}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button,.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 16px;border:1.5px solid currentColor;border-radius:6px;background:none;color:inherit;font:500 17px/1.2 Mukta,"Noto Sans Devanagari",sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer}
+.fill{background:var(--bink);color:var(--band);border-color:var(--bink)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));background:var(--band);color:var(--bink)}
+h1{font-size:28px;line-height:1.05;margin:0 auto 0 0}
+
+/* the typing page: fills the window, the bar stays just above a phone's keyboard */
+.typing{display:flex;flex-direction:column;height:100vh;height:100dvh;height:var(--h,100dvh);overflow:hidden}
+.mode{display:flex}.mode button{min-width:52px;font-size:20px}
+.mode button:first-child{border-radius:6px 0 0 6px}.mode button:last-child{border-radius:0 6px 6px 0;border-left:0}
+.mode [aria-pressed=true]{background:var(--bink);color:var(--band);border-color:var(--bink)}
+textarea{flex:1;display:block;width:100%;min-height:0;padding:20px max(16px,calc((100vw - 1000px)/2));border:0;border-radius:0;outline:0;background:var(--field);color:var(--ink);font:500 27px/1.55 Mukta,"Noto Sans Devanagari",sans-serif;resize:none}
+textarea:focus-visible{outline:0}
+#bar{flex:none;display:flex;align-items:center;gap:4px;height:60px;padding:0 max(8px,calc((100vw - 1000px)/2 - 12px));background:var(--bar);color:#fff;overflow-x:auto;scrollbar-width:none}
+#bar p{margin:0 8px;font-size:16px;line-height:1.25}
+#bar button{flex:none;border:0;font-size:22px;padding:4px 12px}
+#bar button:first-child{background:var(--first);color:var(--firstink)}
+#bar small{font-size:13px;margin-right:6px;opacity:.8}
+#bar progress{flex:1;height:8px;accent-color:#f7c325;margin-right:8px;max-width:240px}
+
+/* the help page */
+main{padding:24px max(16px,calc((100vw - 760px)/2)) 40px}
+h2{font-size:22px;line-height:1.2;margin:28px 0 10px}h2:first-child{margin-top:0}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:0 0 20px}
+dt{font-weight:700}dd{margin:0}p{margin:0 0 10px;max-width:68ch}main a:not(.button){color:var(--red)}
+@media(pointer:coarse){.keys{display:none}#bar small{display:none}}
+@media(max-width:620px){.mode{order:1}header>:not(h1,.mode){order:2;flex:auto}.typing h1{flex:1 0 50%}textarea{font-size:24px;padding-block:14px}}
