@@ -1,15 +1,15 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "files": {
   "fst": {
    "file": "translit.hfstol.gz",
-   "size": 142271893,
-   "gz": 35009157
+   "size": 147946308,
+   "gz": 36356233
   },
   "runtimeData": {
    "file": "runtime_data.json.gz",
-   "size": 5792082,
-   "gz": 1229782
+   "size": 5861866,
+   "gz": 1241821
   },
   "chunks": {
    "file": "chunks.json.gz",
