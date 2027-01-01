@@ -11,7 +11,7 @@ gaotargrablabw -> गावथारग्राब्लाबो | gaotargrabl
 
 The best spelling comes first, then the word as it was typed, then other spellings.
 
-**[Try it in your browser](https://dhrubajgayary-blip.github.io/brxtranslit/)**, with nothing to install. The first visit downloads about 44 MB; what you type stays on your device.
+**[Try it in your browser](https://dhrubajgayary-blip.github.io/brxtranslit/)**, with nothing to install. The first visit downloads about 46 MB; what you type stays on your device.
 
 ## Get it
 
@@ -22,7 +22,7 @@ git clone https://github.com/dhrubajgayary-blip/brxtranslit
 cd brxtranslit
 ```
 
-Download `brxtranslit-data-1.0.0.zip` from the Releases page and unzip it into the `data` folder. Then try it:
+Download `brxtranslit-data-1.1.0.zip` from the Releases page and unzip it into the `data` folder. Then try it:
 
 ```
 cargo run --release --bin brxtranslit -- data mwihur angni
@@ -102,4 +102,4 @@ The code is under the MIT licence, see `LICENSE`. The data files are under [CC B
 
 ## Citation
 
-Dhruba J. Gayary. *brxtranslit: a Bodo typing engine*, v1.0.0, 2026. https://github.com/dhrubajgayary-blip/brxtranslit
+Dhruba J. Gayary. *brxtranslit: a Bodo typing engine*, v1.1.0, 2027. https://github.com/dhrubajgayary-blip/brxtranslit
